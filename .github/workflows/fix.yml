@@ -42,6 +42,10 @@ jobs:
       FLOMO_CONFIG: ${{ secrets.FLOMO_CONFIG }}
       DIDA_CONFIG: ${{ secrets.DIDA_CONFIG }}
       NETEASEMUSIC_CONFIG: ${{ secrets.NETEASEMUSIC_CONFIG }}
+      QQMUSIC_CONFIG: ${{ secrets.QQMUSIC_CONFIG }}
+      KUGOUMUSIC_CONFIG: ${{ secrets.KUGOUMUSIC_CONFIG }}
+      QISHUIMUSIC_CONFIG: ${{ secrets.QISHUIMUSIC_CONFIG }}
+      BODIANMUSIC_CONFIG: ${{ secrets.BODIANMUSIC_CONFIG }}
       KEEP_CONFIG: ${{ secrets.KEEP_CONFIG }}
       STRAVA_CONFIG: ${{ secrets.STRAVA_CONFIG }}
       DUOLINGO_CONFIG: ${{ secrets.DUOLINGO_CONFIG }}

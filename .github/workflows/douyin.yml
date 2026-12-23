@@ -25,6 +25,8 @@ on:
         description: 同步参数 JSON
         required: false
         default: '{}'
+  schedule:
+    - cron: '0 16 * * *'
 
 
 permissions:
